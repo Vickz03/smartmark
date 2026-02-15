@@ -3,6 +3,7 @@
 import { useEffect, useState, useCallback, useMemo } from 'react'
 import { createClient } from '@/utils/supabase/client'
 import { Bookmark as BookmarkType } from '@/types'
+import Image from 'next/image'
 import { Trash2, Hash, Clock, ArrowUpRight, Globe } from 'lucide-react'
 
 interface BookmarkListProps {
@@ -134,13 +135,13 @@ export default function BookmarkList({ bookmarks, setBookmarks, userId, searchQu
                     <div className="space-y-4">
                         <div className="flex items-start justify-between">
                             <div className="w-12 h-12 bg-slate-50 dark:bg-slate-950 rounded-2xl flex items-center justify-center border border-slate-100 dark:border-slate-800 shadow-inner group-hover:scale-110 transition-transform duration-500">
-                                <img
+                                <Image
                                     src={`https://www.google.com/s2/favicons?domain=${getHostname(bookmark.url)}&sz=64`}
-                                    alt=""
+                                    alt="Icon"
+                                    width={24}
+                                    height={24}
                                     className="w-6 h-6 object-contain grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500"
-                                    onError={(e) => {
-                                        (e.target as HTMLImageElement).src = 'https://www.google.com/s2/favicons?domain=example.com&sz=64'
-                                    }}
+                                    unoptimized
                                 />
                             </div>
 

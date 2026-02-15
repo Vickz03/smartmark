@@ -155,7 +155,7 @@ export default function SettingsContent({ user }: SettingsContentProps) {
                                     <Sparkles className="w-10 h-10 mb-6 animate-pulse" />
                                     <h3 className="text-xl font-black tracking-tight mb-2">SmartMark Pro</h3>
                                     <p className="text-indigo-100 text-sm font-semibold leading-relaxed mb-6">
-                                        You're currently using the Pro version with unlimited bookmarks and real-time cloud sync enabled.
+                                        You&apos;re currently using the Pro version with unlimited bookmarks and real-time cloud sync enabled.
                                     </p>
                                     <div className="w-full h-1.5 bg-white/20 rounded-full overflow-hidden">
                                         <div className="w-[85%] h-full bg-white rounded-full"></div>

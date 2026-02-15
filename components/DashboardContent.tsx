@@ -79,7 +79,7 @@ export default function DashboardContent({
                                         {pageTitle}
                                     </h1>
                                     <p className="text-base text-slate-500 dark:text-slate-400 font-medium">
-                                        Let’s organize your digital library today.
+                                        Let&apos;s organize your digital library today.
                                     </p>
                                 </div>
                             </div>
